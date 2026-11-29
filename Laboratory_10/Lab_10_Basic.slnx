@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lab_10_Advanced/Lab_10_Advanced.vcxproj" Id="5457ca1a-f8a2-45c7-8f61-5fffb3a2f718" />
+  <Project Path="Lab_10_Basic/Lab_10_Basic.vcxproj" Id="6ebaa1da-130c-4720-8deb-7c1667b95b81" />
+  <Project Path="Lab_10_Medium/Lab_10_Medium.vcxproj" Id="7b2a4fca-fcec-47ba-97fd-823b4d00f863" />
+</Solution>
